@@ -1864,7 +1864,7 @@
           "awayTeam": "Panathinaikos",
           "awayManager": "tomasas9",
           "date": "2027-01-07",
-          "time": "19:00"
+          "time": "19:20"
         },
         {
           "homeTeam": "Stambulo „Anadolu Efes“",
@@ -1970,6 +1970,14 @@
           "time": "21:00"
         },
         {
+          "homeTeam": "Maccabi",
+          "homeManager": "dzonilexus",
+          "awayTeam": "Bayern",
+          "awayManager": "vytolas21",
+          "date": "2027-01-12",
+          "time": "21:05"
+        },
+        {
           "homeTeam": "Panathinaikos",
           "homeManager": "tomasas9",
           "awayTeam": "Valencia",
@@ -1982,14 +1990,6 @@
           "homeManager": "easymano",
           "awayTeam": "Milano „Olimpia“",
           "awayManager": "shmitas",
-          "date": "2027-01-12",
-          "time": "21:30"
-        },
-        {
-          "homeTeam": "Maccabi",
-          "homeManager": "dzonilexus",
-          "awayTeam": "Bayern",
-          "awayManager": "vytolas21",
           "date": "2027-01-12",
           "time": "21:30"
         },
@@ -3597,7 +3597,7 @@
   "source": {
     "schedule": "EuroLeague oficialus 2026–27 kalendoriaus PDF • 38 turai × 10 rungtynių",
     "managerScores": "GitHub • administratoriaus įvesti taškai",
-    "lastUpdate": "2026-12-04T15:52:32.667Z"
+    "lastUpdate": "2026-12-04T22:50:06.588Z"
   },
   "market": {
     "status": "open",
